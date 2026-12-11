@@ -1,0 +1,5 @@
+# Left out of the public mirror (chuventures/vexpay-prestashop): the tests read monorepo paths (the
+# shared contract fixtures) and docker/ is the test store (integration.sh, e2e.mjs).
+/tests export-ignore
+/docker export-ignore
+/phpunit.xml export-ignore

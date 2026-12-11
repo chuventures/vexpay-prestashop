@@ -1,0 +1,26 @@
+{
+    "name": "vexpay/prestashop",
+    "description": "VEX Pay payment module for PrestaShop 8.1 to 9.x (module folder vexpay/). Released as an installable zip, not on Packagist.",
+    "type": "prestashop-module",
+    "license": "MIT",
+    "require": {
+        "php": ">=8.1",
+        "ext-curl": "*",
+        "ext-json": "*"
+    },
+    "require-dev": {
+        "friendsofphp/php-cs-fixer": "^3",
+        "phpunit/phpunit": "^10.5",
+        "prestashop/php-dev-tools": "^5"
+    },
+    "autoload": {
+        "psr-4": { "VexPay\\PrestaShop\\": "vexpay/src/" }
+    },
+    "autoload-dev": {
+        "psr-4": { "VexPay\\PrestaShop\\Tests\\": "tests/" }
+    },
+    "config": {
+        "sort-packages": true,
+        "platform-check": false
+    }
+}
