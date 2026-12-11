@@ -3,7 +3,7 @@
 /**
  * VEX Pay for PrestaShop
  *
- * @author    VEX Pay
+ * @author    Chu Capital, C.A.
  * @copyright Chu Capital, C.A.
  * @license   https://opensource.org/licenses/MIT MIT License
  */
@@ -36,8 +36,8 @@ class Vexpay extends PaymentModule
     {
         $this->name = 'vexpay';
         $this->tab = 'payments_gateways';
-        $this->version = '0.1.1';
-        $this->author = 'VEX Pay';
+        $this->version = '0.1.2';
+        $this->author = 'Chu Capital, C.A.';
         $this->need_instance = 0;
         $this->ps_versions_compliancy = ['min' => '8.1.0', 'max' => '9.99.99'];
         $this->bootstrap = true;

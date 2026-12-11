@@ -1,7 +1,7 @@
 {**
  * VEX Pay for PrestaShop
  *
- * @author    VEX Pay
+ * @author    Chu Capital, C.A.
  * @copyright Chu Capital, C.A.
  * @license   https://opensource.org/licenses/MIT MIT License
  *}
