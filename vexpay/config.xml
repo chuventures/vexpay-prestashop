@@ -2,7 +2,7 @@
 <module>
     <name>vexpay</name>
     <displayName><![CDATA[VEX Pay]]></displayName>
-    <version><![CDATA[0.1.2]]></version>
+    <version><![CDATA[0.1.3]]></version>
     <description><![CDATA[Cobra con VEX Pay: tu comprador paga en la página segura de VEX Pay y el pedido se actualiza solo.]]></description>
     <author><![CDATA[Chu Capital, C.A.]]></author>
     <tab><![CDATA[payments_gateways]]></tab>
